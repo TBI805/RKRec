@@ -1,0 +1,22 @@
+# Saved models
+/saved*
+*.pth
+
+conda/
+.github/
+.history/
+.DS_Store
+
+.vscode/
+.idea/
+*.pyc
+*.log
+log_tensorboard
+saved/
+*.lprof
+*.egg-info/
+docs/build/
+wandb/*
+/ray_log*
+
+.claude/

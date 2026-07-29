@@ -1,0 +1,21 @@
+
+hidden_size: 64                 # (int) Number of features in the hidden state.
+num_layers: 2                   # (int) Number of Mamba layers.
+dropout_prob: 0.5               # (float) Dropout rate.
+loss_type: 'CE'                 # (str) Type of loss function. Range in ['BPR', 'CE'].
+
+n_groups: 8
+n_poles: 6
+fir_order: 4
+kernel_size: 50
+pole_max: 0.995
+
+cl_weight: 0.2
+cl_temperature: 0.2
+
+# yelp {'cl_weight': 0.3, 'kernel_size': 100}
+# sports {'cl_weight': 0.1, 'kernel_size': 5}
+# beauty  {'cl_weight': 0.4, 'kernel_size': 25}
+# video games {'cl_weight': 0.2, 'kernel_size': 50, 'cl_temperature': 0.4}
+# toys {'cl_weight': 0.1, 'kernel_size': 25}
+# ml-1m {'cl_weight': 0.3, 'kernel_size': 200}
