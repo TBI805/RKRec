@@ -1,6 +1,6 @@
 # RKRec
 
-_Explicit Lag-Wise Influence Modeling via Rational Kernel Mixer for Sequential Recommendation_.
+The code for our paper: _Explicit Lag-Wise Influence Modeling via Rational Kernel Mixer for Sequential Recommendation_ (AAAI 2027 Main Technical Track).
 
 ---
 
