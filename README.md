@@ -1,6 +1,6 @@
 # RKRec
 
-_Explicit Lag-Wise Influence Modeling via Rational Kernel Mixer for Sequential Recommendation_ (built on RecBole).
+_Explicit Lag-Wise Influence Modeling via Rational Kernel Mixer for Sequential Recommendation_.
 
 ---
 
