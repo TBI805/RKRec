@@ -69,3 +69,7 @@ Best per-dataset values for `kernel_size` and `cl_weight` (from the same file):
 | **Toys** | `25` | `0.1` | `python run_recbole.py --model=RKRec --dataset=toys --kernel_size=25 --cl_weight=0.1` |
 | **Yelp** | `100` | `0.3` | `python run_recbole.py --model=RKRec --dataset=yelp --kernel_size=100 --cl_weight=0.3` |
 | **ML-1M** | `200` | `0.3` | `python run_recbole.py --model=RKRec --dataset=ml-1m --kernel_size=200 --cl_weight=0.3` |
+
+## Acknowledgments
+
+This implementation is based on the [RecBole](https://github.com/RUCAIBox/RecBole) recommendation library. We appreciate their outstanding work.
