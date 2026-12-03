@@ -57,7 +57,9 @@ python run_recbole.py --model=RKRec --dataset=beauty --learning_rate=0.001 --ker
 
 ## Settings
 
-Default config lives in [RKRec.yaml](recbole/properties/model/RKRec.yaml).
+The default config lives in [RKRec.yaml](recbole/properties/model/RKRec.yaml).
+
+The code of RKRec is in [rkrec.py](recbole/model/sequential_recommender/rkrec.py)
 
 Best per-dataset values for `kernel_size` and `cl_weight` (from the same file):
 
