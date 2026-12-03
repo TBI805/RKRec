@@ -18,7 +18,7 @@ Six datasets were used to test RKRec:
 
 ### Getting the Data
 
-Put the `.inter` files under the `dataset/` folder (e.g. `dataset/beauty/`, `dataset/yelp/`). These are RecBole's official preprocessed datasets. Grab them from:
+Put the `.inter` files under the `dataset/` folder (e.g. `dataset/amazon-beauty-rating/`, `dataset/yelp/`). These are RecBole's official preprocessed datasets. Grab them from:
 
 - GitHub: [RUCAIBox/RecDatasets](https://github.com/RUCAIBox/RecDatasets)
 - Google Drive: [link](https://drive.google.com/drive/folders/1so0lckI6N6_niVEYaBu-LIcpOdZf99kj?usp=sharing)
@@ -49,10 +49,10 @@ python run_recbole.py --model=RKRec --dataset=<dataset_name>
 
 ```bash
 # Beauty
-python run_recbole.py --model=RKRec --dataset=beauty
+python run_recbole.py --model=RKRec --dataset=amazon-beauty-rating
 
 # With custom settings
-python run_recbole.py --model=RKRec --dataset=beauty --learning_rate=0.001 --kernel_size=50
+python run_recbole.py --model=RKRec --dataset=amazon-beauty-rating --learning_rate=0.001 --kernel_size=50
 ```
 
 ## Settings
@@ -65,10 +65,10 @@ Best per-dataset values for `kernel_size` and `cl_weight` (from the same file):
 
 | Dataset | `kernel_size` | `cl_weight` | Run command |
 |---|---|---|---|
-| **Beauty** | `25` | `0.4` | `python run_recbole.py --model=RKRec --dataset=beauty --kernel_size=25 --cl_weight=0.4` |
-| **Sports** | `5` | `0.1` | `python run_recbole.py --model=RKRec --dataset=sports --kernel_size=5 --cl_weight=0.1` |
-| **Video** | `50` | `0.2` | `python run_recbole.py --model=RKRec --dataset=video --kernel_size=50 --cl_weight=0.2 --cl_temperature=0.4` |
-| **Toys** | `25` | `0.1` | `python run_recbole.py --model=RKRec --dataset=toys --kernel_size=25 --cl_weight=0.1` |
+| **Beauty** | `25` | `0.4` | `python run_recbole.py --model=RKRec --dataset=amazon-beauty-rating --kernel_size=25 --cl_weight=0.4` |
+| **Sports** | `5` | `0.1` | `python run_recbole.py --model=RKRec --dataset=amazon-sports-rating --kernel_size=5 --cl_weight=0.1` |
+| **Video** | `50` | `0.2` | `python run_recbole.py --model=RKRec --dataset=amazon-video-rating --kernel_size=50 --cl_weight=0.2 --cl_temperature=0.4` |
+| **Toys** | `25` | `0.1` | `python run_recbole.py --model=RKRec --dataset=amazon-toys-rating --kernel_size=25 --cl_weight=0.1` |
 | **Yelp** | `100` | `0.3` | `python run_recbole.py --model=RKRec --dataset=yelp --kernel_size=100 --cl_weight=0.3` |
 | **ML-1M** | `200` | `0.3` | `python run_recbole.py --model=RKRec --dataset=ml-1m --kernel_size=200 --cl_weight=0.3` |
 
