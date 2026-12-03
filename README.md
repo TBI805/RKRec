@@ -24,6 +24,19 @@ Put the `.inter` files under the `dataset/` folder (e.g. `dataset/beauty/`, `dat
 - Google Drive: [link](https://drive.google.com/drive/folders/1so0lckI6N6_niVEYaBu-LIcpOdZf99kj?usp=sharing)
 - Baidu Wangpan: [link](https://pan.baidu.com/s/1p51sWMgVFbAaHQmL4aD_-g) (code: `e272`)
 
+
+## Dataset Statistics
+
+Dataset statistics after 5-core preprocessing (Sports = Sports & Outdoors; Games = Video Games; Toys = Toys & Games).
+
+| Metric | Beauty | Sports | Games | Toys | Yelp | ML-1M |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **#Users** | 22,364 | 35,599 | 24,304 | 19,413 | 30,450 | 6,040 |
+| **#Items** | 12,102 | 18,358 | 10,673 | 11,925 | 20,039 | 3,416 |
+| **#Inter** | 198,502 | 296,337 | 231,780 | 167,597 | 316,541 | 999,611 |
+| **Sparsity (%)** | 99.9 | 100.0 | 99.9 | 99.9 | 99.9 | 95.2 |
+| **Avg. Length** | 8.88 | 8.32 | 9.54 | 8.63 | 10.40 | 165.5 |
+
 ---
 
 ## Running RKRec
